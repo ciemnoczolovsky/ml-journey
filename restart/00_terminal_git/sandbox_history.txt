@@ -1,0 +1,16 @@
+ 1152  mv arsenal.txt arsenal_fc.txt
+ 1153  cd ..
+ 1154  cp teams ../archive/teams_backup
+ 1155  cp -r teams ../archive/teams_backup
+ 1156  cd ..
+ 1157  cd ..
+ 1158  ls -R ~/sandbox
+ 1159  cd sandbox
+ 1160  ls -R
+ 1161  cd matches
+ 1162  echo "Tottenham 2-1 Arsenal" >> 2026-11.txt
+ 1163  echo "Cheslea 2-2 Arsenal" >> 2026-11.txt
+ 1164  echo "Chelsea 2-4 Tottenham" >> 2026-11.txt
+ 1165  cd ..
+ 1166  cat matches/2026-11.txt
+ 1167  wc -l matches/2026-11.txt
